@@ -23,8 +23,7 @@
 </ul>
 
 <h2>5. Optionale KI-Auslesung von Belegen</h2>
-<p>Wenn du die Funktion „Beleg auslesen“ aktiv nutzt und dafür einen eigenen Google-Gemini-API-Schlüssel hinterlegst, wird die ausgewählte Datei (Bild oder PDF) über eine verschlüsselte Verbindung (HTTPS) direkt an Google (Google Ireland Limited / Google LLC) übermittelt, um die Belegdaten automatisiert auszulesen.
-Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung bzw. deiner aktiven Nutzung der Funktion (Art. 6 Abs. 1 lit. a / lit. b DSGVO) im Rahmen deines eigenen Google-API-Kontos. Es gelten die Nutzungsbedingungen und Datenschutzhinweise von Google. Ohne Hinterlegung eines eigenen API-Schlüssels findet keinerlei Datenübertragung an Google statt. Dein API-Schlüssel wird ausschließlich lokal auf deinem Gerät gespeichert und nicht an mich übermittelt.
+<p>Wenn du die Funktion „Beleg auslesen“ aktiv nutzt und dafür einen eigenen Google-Gemini-API-Schlüssel hinterlegst, wird die ausgewählte Datei (Bild oder PDF) über eine verschlüsselte Verbindung (HTTPS) direkt an Google (Google Ireland Limited / Google LLC) übermittelt, um die Belegdaten automatisiert auszulesen. Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung bzw. deiner aktiven Nutzung der Funktion (Art. 6 Abs. 1 lit. a / lit. b DSGVO) im Rahmen deines eigenen Google-API-Kontos. Es gelten die Nutzungsbedingungen und Datenschutzhinweise von Google (https://policies.google.com/privacy). Du kannst diese Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem du den hinterlegten API-Schlüssel in der App wieder löschst. Ohne Hinterlegung eines eigenen API-Schlüssels findet keinerlei Datenübertragung an Google statt. Dein API-Schlüssel wird ausschließlich lokal auf deinem Gerät gespeichert und nicht an mich übermittelt.
 </p>
 
 <h2>6. Sicherungen</h2>
@@ -44,5 +43,5 @@ Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung bzw. deiner aktiven N
 
 <hr>
 <h2>Privacy Policy (English summary)</h2>
-<p>Lade Monitor stores all data locally on your device. There are no accounts, no servers operated by the developer, no ads and no analytics. If you use the optional receipt scan with your own Gemini API key, the selected image is sent over HTTPS to Google’s Gemini API; without a key nothing is transmitted. Android may back up app data to your Google account (an operating-system feature you can disable in Android settings). You can delete all data in the app or by uninstalling it. Contact: KSSiLab@gmx.de</p>
+<p>Lade Monitor stores all data locally on your device. There are no accounts, no servers operated by the developer, no ads and no analytics. If you use the optional receipt scan with your own Gemini API key, the selected image or PDF is sent directly over HTTPS to Google’s Gemini API (see Google Privacy Policy: https://policies.google.com/privacy); without a key nothing is transmitted. Android may back up app data to your Google account (an operating-system feature you can disable in Android settings). You can delete all data in the app or by uninstalling it. Contact: KSSiLab@gmx.de</p>
 </body></html>
