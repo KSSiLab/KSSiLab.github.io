@@ -23,7 +23,9 @@
 </ul>
 
 <h2>5. Optionale KI-Auslesung von Belegen</h2>
-<p>Wenn du die Funktion „Beleg auslesen“ nutzt und dafür einen eigenen Gemini-API-Schlüssel hinterlegst, wird das ausgewählte Bild bzw. PDF über eine verschlüsselte Verbindung (HTTPS) an Google (Gemini API) gesendet, um die Werte auszulesen. Für diese Verarbeitung gelten die Bedingungen und die Datenschutzhinweise von Google. Ohne eigenen Schlüssel findet keine Übertragung statt. Der Schlüssel wird nur lokal auf deinem Gerät gespeichert.</p>
+<p>Wenn du die Funktion „Beleg auslesen“ aktiv nutzt und dafür einen eigenen Google-Gemini-API-Schlüssel hinterlegst, wird die ausgewählte Datei (Bild oder PDF) über eine verschlüsselte Verbindung (HTTPS) direkt an Google (Google Ireland Limited / Google LLC) übermittelt, um die Belegdaten automatisiert auszulesen.
+Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung bzw. deiner aktiven Nutzung der Funktion (Art. 6 Abs. 1 lit. a / lit. b DSGVO) im Rahmen deines eigenen Google-API-Kontos. Es gelten die Nutzungsbedingungen und Datenschutzhinweise von Google. Ohne Hinterlegung eines eigenen API-Schlüssels findet keinerlei Datenübertragung an Google statt. Dein API-Schlüssel wird ausschließlich lokal auf deinem Gerät gespeichert und nicht an mich übermittelt.
+</p>
 
 <h2>6. Sicherungen</h2>
 <p>Die App legt lokale Sicherungen auf dem Gerät an und kann eine Sicherungsdatei erzeugen, die du selbst speicherst oder teilst. Zusätzlich kann das Betriebssystem Android die App-Daten in dein Google-Konto sichern (Android-Backup). Das ist eine Funktion von Android; du kannst sie in den Android-Einstellungen unter „Google“ → „Sicherung“ abschalten. Hierfür gelten die Datenschutzbestimmungen von Google.</p>
