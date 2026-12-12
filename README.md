@@ -1,4 +1,4 @@
-<!doctype html>
+
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Datenschutzerklärung – Lade Monitor</title>
 <style>:root{color-scheme:light dark}body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;background:#fff;color:#0f172a}@media(prefers-color-scheme:dark){body{background:#0f172a;color:#e2e8f0}}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.8rem}a{color:#0d9488}</style></head>
