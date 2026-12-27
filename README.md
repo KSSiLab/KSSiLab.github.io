@@ -7,7 +7,7 @@
 <p>Stand: Dezember 2026</p>
 
 <h2>1. Verantwortlicher</h2>
-<p>Kevin Sieben<br>Rheinstraße 159<br>41749 Viersen<br>E-Mail: KSSiLab@gmx.de</p>
+
 
 <h2>2. Kurzfassung</h2>
 <p>Lade Monitor speichert alle Daten ausschließlich lokal auf deinem Gerät. Es gibt kein Benutzerkonto, keinen eigenen Server, keine Werbung und keine Analyse- oder Tracking-Dienste. Ich erhalte keine Daten von dir.</p>
