@@ -43,5 +43,5 @@
 
 <hr>
 <h2>Privacy Policy (English summary)</h2>
-<p>Lade Monitor stores all data locally on your device. There are no accounts, no servers operated by the developer, no ads and no analytics. If you use the optional receipt scan with your own Gemini API key, the selected image or PDF is sent directly over HTTPS to Google’s Gemini API (see Google Privacy Policy: https://policies.google.com/privacy); without a key nothing is transmitted. Android may back up app data to your Google account (an operating-system feature you can disable in Android settings). You can delete all data in the app or by uninstalling it. Contact: KSSiLab@gmx.de</p>
+<p>Lade Monitor stores all data locally on your device. There are no accounts, no servers operated by the developer, no ads and no analytics. If you use the optional receipt scan with your own Gemini API key, the selected image or PDF is sent directly over HTTPS to Google’s Gemini API (see Google Privacy Policy: https://policies.google.com/privacy); without a key nothing is transmitted. Android may back up app data to your Google account (an operating-system feature you can disable in Android settings). You can delete all data in the app or by uninstalling it. Contact: </p>
 </body></html>
